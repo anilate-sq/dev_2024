@@ -8,5 +8,5 @@ def test_vip_discount():
     result2 = finale_price(total2, vip2)
     result3 = finale_price(total3, vip3)
     assert result1 == 900
-    assert result2 == 1810
+    assert result2 == 1800
     assert result3 == 2700

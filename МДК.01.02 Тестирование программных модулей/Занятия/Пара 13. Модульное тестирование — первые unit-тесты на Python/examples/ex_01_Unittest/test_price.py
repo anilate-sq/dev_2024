@@ -10,3 +10,8 @@ class TestPrice(unittest.TestCase):
         self.assertEqual(actual1, 900)
         self.assertEqual(actual2, 1800)
         self.assertEqual(actual3, 2700)
+
+    def test_raise_vip(self):
+        with self.assertRaises(ValueError):
+            finale_price(0, True)
+            
